@@ -55,7 +55,8 @@ description: "在新增浮层、弹窗或调整层级时使用。"
 | `PopupMask`（内部基元） | 实例内 `0`，面板 `1` |
 | `Dropdown` / `Popover` | `--z-floating` |
 | `Tooltip` / `Toast` / `LoadingOverlay` / `LoadingBlock` | `--z-feedback` |
-| 固定导航 / Tabbar / Sticky | `--z-base` |
+| 固定导航 / Tabbar | `--z-base` |
+| `Sticky` | 默认不设 z-index，由调用方显式传入并受约束 |
 
 ## 5. 验收要点
 
