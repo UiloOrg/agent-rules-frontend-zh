@@ -105,6 +105,12 @@ description: '在实现或评审移动端/触屏交互、响应式布局、浮�
 - 截图按测试环境纪律：入口 → 过程 → 结果，浅色/深色，一图一要点。
 - 审计选择器必须匹配真实 DOM 的实际 class，不按猜测或旧命名。
 
+## 5.1 视口与缩放边界
+
+- 移动端页面配置 viewport 禁止用户手动缩放（`user-scalable=no`、`maximum-scale=1`），设置 `-webkit-text-size-adjust: 100%` 与 `format-detection: telephone=no`，触控交互使用 `touch-action: manipulation`，避免 iOS 聚焦自动放大与文本自适应膨胀。
+- 上述禁止的是聚焦自动放大、用户手动缩放与文本自动膨胀；不禁止用户系统字号和项目显式根字号适配（`text-scale`、`-apple-system-body`、根字号 16/20/24、`rem` 跟随用户字体设置），两者测试口径分别保留，不得因禁用缩放移除系统字号支持。
+- 移动端溢出与输入态必须在 WebKit/Safari 真实复现并验证，不只在桌面 Chromium 断言。
+
 ## 6. 验收
 
 - [ ] 结构模式由输入模式判定工具确定，CSS 布局由容器查询/断点承担。

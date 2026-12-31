@@ -276,6 +276,11 @@ description: '在写前端样式、组件或 UI 状态时使用。'
 - 深色切换：`document.documentElement.dataset.theme = 'dark' | 'light'`。
 - 统一视觉示例：输出浅色与深色对照截图。
 
+## 15.1 字体与图标
+
+- 禁止使用 Google Fonts；禁止 fontsource emoji 字体（色彩位图 emoji 体积大、跨平台渲染不一致）。需要品牌字体时自托管可变字体并做子集化，优先系统字体栈保证中文覆盖与离线可用。
+- 图标使用一致的 SVG/图标库，不把 emoji 当图标；字体与图标接入必须经真实浏览器验证渲染，检查字形宽度/高度、换行、对比度与截图，不能只看 CSS 或构建通过。
+
 ## 16. 参考来源
 
 - WCAG 2.2（对比度、焦点可见、减少动效）：https://www.w3.org/TR/WCAG22/

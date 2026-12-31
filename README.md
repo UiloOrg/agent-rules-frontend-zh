@@ -21,7 +21,7 @@ git submodule add https://github.com/UiloOrg/agent-rules-frontend-zh.git docs/ag
 
 ## 贡献与治理
 
-- 规则格式：只使用 frontmatter `name`（kebab-case）与 `description`（做什么 + 何时使用），单文件不超过 25 KB。
+- 规则格式：使用英文 kebab-case 文件名；frontmatter 仅使用 Agent Skills 字段（`name`、`description`、`license`、`compatibility`、`metadata`、`allowed-tools`），`metadata` 仅字符串键值；`name` 必填且唯一（推荐英文 kebab-case，可按语言本地化），`description` 写做什么 + 何时使用；单文件不超过 25 KB。
 - 提交前运行 `uilo-agents-md check --only rules`；外部提交使用 `git commit -s`（DCO 1.1）。
 - 所有公开规则变更须提交全部已支持语言公开仓的配对 PR；英文仓完成翻译与配对评审后再开放。
 - 不接受凭据、内部基础设施、私有配额、真实用户信息或未发布产品参数；安全问题按 [SECURITY.md](https://github.com/UiloOrg/agent-rules-zh/blob/main/SECURITY.md) 私密上报。
